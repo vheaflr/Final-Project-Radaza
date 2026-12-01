@@ -41,10 +41,16 @@ EXAMPLE:
 Minimum of 5 meaningful AI logs.
 -->
 
-## Entry 1: [Date]
-- **User story:**
-- **What I asked:**
-- **What the AI suggested:**
-- **What I changed or rejected, and why:**
-- **How I tested it:**
-- **What I learned:**
+## Entry 1: December 1, 2026
+
+- **User story:** As a student, I want to browse, search, and filter available campus offices, so that I can quickly find the specific office I need to visit. 
+
+- **What I asked:** A step-by-step plan for US1, Step 1 code for `index.html`, and beginner JS explanations.
+
+- **What the AI suggested:** A 4-step plan for US1, a `<main>` layout with search/filter, office list, and `<dialog>`, and explanations of JS concepts.
+
+- **What I changed or rejected, and why:** Kept my own `<head>`, `<div class="app">`, and styled `.topbar` with a `Q` logo and `?` button; didn't add the `<main>`/search/dialog block yet because I wanted my topbar structure first.
+
+- **How I tested it:** Live Preview
+
+- **What I learned:** JavaScript needs element selectors, data arrays, rendering functions, event listeners, and dialog controls to make the page interactive.
