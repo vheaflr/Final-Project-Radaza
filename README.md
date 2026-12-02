@@ -34,4 +34,4 @@ Vhea Flor G. Radaza - Developer
 - 
 
 ## Live Link
-<!-- Add your GitHub Pages link once deployed. -->
+https://vheaflr.github.io/Final-Project-Radaza/
