@@ -163,5 +163,38 @@
                    aria-live="polite">
                     Select an office before adding a walk-in customer.
                 </p>
+            </section>
 
+<!-- ACTIVE QUEUE TABLE -->
+    <section class="admin-ticket-card">
+                <div class="admin-ticket-heading">
+                    <div>
+                        <p class="eyebrow">CUSTOMER LIST</p>
+                        <h3>Queue Tickets</h3>
+                        <p class="section-description">
+                            View the sample walk-ins and student-generated tickets.
+                        </p>
+                </div>
+                <span id="admin-queue-status" class="admin-status-badge">
+                        Queue Active
+                    </span>
+                </div>
+                <div class="admin-table-wrap">
+                    <table class="admin-ticket-table">
+                        <thead>
+                            <tr>
+                                <th>Queue Number</th>
+                                <th>Student ID</th>
+                                <th>Type</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="admin-ticket-list">
+                            <tr>
+                                <td colspan="4">Loading queue information...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
