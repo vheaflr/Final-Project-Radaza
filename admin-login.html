@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QueueLess Campus | Admin Login</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="admin.js" defer></script>
+    
+</head>
+<body>
+    <main class="admin-login-page">
+
+        <header class="topbar">
+            <a href="index.html" class="brand">
+                <span class="brand-icon">Q</span>
+                <span>QueueLess <span class="brand-campus">Campus</span></span>
+            </a>
+
+            <a href="index.html" class="nav-button">Back to Home</a>
+        </header>
+
+        <section class="login-card">
+            <div class="login-icon">Q</div>
+
+            <p class="eyebrow">ADMINISTRATOR ACCESS</p>
+            <h1>Welcome Back</h1>
+            <p class="login-description">
+                Sign in to manage campus office queues.
+            </p>
+
+            <form id="admin-login-form">
+                <label for="admin-username">Username</label>
+                <input
+                    type="text"
+                    id="admin-username"
+                    placeholder="Enter admin username"
+                    autocomplete="username"
+                    required
+                >
+
+                <label for="admin-password">Password</label>
+                <input
+                    type="password"
+                    id="admin-password"
+                    placeholder="Enter admin password"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <p id="login-message" class="form-message"></p>
+
+                <button type="submit" class="admin-primary-button">
+                    Sign In
+                </button>
+            </form>
+
+            <p class="login-note">
+                Authorized administrators only.
+            </p>
+        </section>
+
+        <footer class="home-footer">
+            <a href="index.html" class="footer-brand">QueueLess Campus</a>
+            <p>© 2026 QueueLess Campus. All rights reserved.</p>
+        </footer>
+
+    </main>
+</body>
+</html>
