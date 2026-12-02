@@ -3,94 +3,135 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="QueueLess Campus helps students check campus office queues.">
-    <title>QueueLessCampus</title>
+    <meta name="description" content="QueueLess Campus helps students check campus office queues and estimated waiting times.">
+    <title>QueueLess Campus | Home</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
+    <script src="queue-data.js" defer></script>
 </head>
 <body>
 
-    <div class="app">
+    <main class="home-page">
 
 <!-- TOP NAVIGATION -->
-        <header class="topbar">
-            <a href="#home" class="brand">
+         <header class="topbar">
+            <a href="index.html" class="brand">
                 <span class="brand-icon">Q</span>
-                <span>QueueLess<span class="brand-campus"> Campus</span></span>
+                <span>QueueLess <span class="brand-campus">Campus</span></span>
             </a>
 
             <nav class="top-actions" aria-label="Main navigation">
-                <a href="#offices" class="nav-button">Offices</a>
-                <a href="#my-queue" class="nav-button yellow-button">My Queue</a>
-                <a href="#help" class="help-button" aria-label="Help">?</a>
-           </nav>
+                <a href="index.html" class="nav-button" data-nav="home">Home</a>
+                <a href="app.html#offices" class="nav-button" data-nav="offices">Offices</a>
+                <a href="app.html#my-queue" class="nav-button" data-nav="my-queue">My Queue</a>
+                <a href="admin-login.html" class="nav-button" data-nav="admin">Admin</a>
+                <a href="app.html#help" class="help-button" data-nav="help" aria-label="Help">?</a>
+            </nav>
         </header>
 
 <!-- MAIN CONTENT -->
-
-        <main id="home">
-
-            <section class="welcome">
-                <div>
-                    <p class="eyebrow">YOUR CAMPUS, MADE EASIER</p>
-                    <h1>Less waiting.<br><span>More time for you.</span></h1>
-                    <p class="welcome-text">
-                        Find your campus office and check its queue
-                        before you spend time waiting in line.
-                    </p>
+        <section class="home-hero">
+            <div class="home-hero-content">
+                <p class="home-eyebrow">SMARTER CAMPUS EXPERIENCE</p>
+                <h1>Skip the long wait.<br><span>Make time for what matters.</span></h1>
+                <p class="home-description">
+                    QueueLess Campus helps students check office queues,
+                    view estimated waiting times, and get their queue
+                    numbers without waiting in long lines.
+                </p>
+                <div class="home-hero-buttons">
+                    <a href="app.html#offices" class="home-primary-button">
+                        Explore Offices <span>→</span>
+                    </a>
+                    <a href="#how-it-works" class="home-secondary-button">Learn More</a>
                 </div>
-                <div class="welcome-badge">
-                    <span class="badge-icon">✓</span>
+                <div class="home-note">
+                    <span class="home-note-dot"></span>
+                    A simpler way to manage campus transactions
+                </div>
+            </div>
+
+            <div class="home-hero-card">
+                <div class="preview-header">
                     <div>
-                        <strong>Student Portal</strong>
-                        <small>Queue information in one place</small>
+                        <p class="preview-label">QUEUE OVERVIEW</p>
+                        <h3>Campus Offices</h3>
                     </div>
+                    <span class="preview-status">Sample</span>
                 </div>
-            </section>
-
-<!--SEARCH BAR-->
-
-             <form action="#offices" method="get"
-                class="search-form" id="office-search-form">
-                    <label for="office-search" class="search-icon">⌕</label>
-                    <input
-                        type="search"
-                        id="office-search"
-                        name="office"
-                        placeholder="Search campus offices..."
-                    >
-                    <button type="submit" class="search-button">
-                        Search
-                    </button>
-                </form>
-
-<!--QUICK ACTIONS-->
-    
-            <section class="filter-section">
-                    <button class="filter active" data-filter="all">All Offices</button>
-                    <button class="filter" data-filter="registrar">Registrar</button>
-                    <button class="filter" data-filter="cashier">Cashier</button>
-                    <button class="filter" data-filter="clinic">Clinic</button>
-                    <button class="filter" data-filter="guidance">Guidance</button>
-                    <button class="filter" data-filter="atao">ATAO</button>
-                    <button class="filter" data-filter="sasafao">SASAFAO</button>
-                    <button class="filter" data-filter="sasdd">SASDD</button>
-                    </section>
-
-<!--QUEUE OVERVIEW-->
-
-            <section class="overview-heading">
-                <div>
-                    <p class="eyebrow">CAMPUS SERVICES</p>
-                    <h2>Office Queue Overview</h2>
-                    <p class="section-description">
-                        Choose an office to view its sample queue information.
-                    </p>
+                <div class="preview-office">
+                    <div class="preview-icon">R</div>
+                    <div class="preview-office-info">
+                        <strong>Registrar's Office</strong>
+                        <small>Currently serving</small>
+                    </div>
+                    <div class="preview-number">R-024</div>
                 </div>
+                <div class="preview-office">
+                    <div class="preview-icon yellow">C</div>
+                    <div class="preview-office-info">
+                        <strong>Cashier's Office</strong>
+                        <small>Currently serving</small>
+                    </div>
+                    <div class="preview-number">C-012</div>
+                </div>
+                <div class="preview-office">
+                    <div class="preview-icon">CL</div>
+                    <div class="preview-office-info">
+                        <strong>Campus Clinic</strong>
+                        <small>Currently serving</small>
+                    </div>
+                    <div class="preview-number">CL-006</div>
+                </div>
+                <div class="preview-footer">
+                    <span class="preview-footer-dot"></span>
+                    Check queues before visiting an office
+                </div>
+            </div>
+        </section>
 
-                <span class="sample-status">
-                    <span class="status-dot"></span>
-                    Demo Live Status
-                </span>
-            </section>
-            
+        <section class="home-features" id="how-it-works">
+            <div class="home-section-heading">
+                <p class="home-eyebrow">SIMPLE AND CONVENIENT</p>
+                <h2>How QueueLess Campus Works</h2>
+                <p>Three simple steps to make your campus transactions easier.</p>
+            </div>
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <div class="feature-number">01</div>
+                    <div class="feature-icon">⌕</div>
+                    <h3>Choose an Office</h3>
+                    <p>Browse the available campus offices and check their current queue status.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-number">02</div>
+                    <div class="feature-icon">▤</div>
+                    <h3>Get Your Queue Number</h3>
+                    <p>Enter your student ID and select the office to generate your queue ticket.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-number">03</div>
+                    <div class="feature-icon">✓</div>
+                    <h3>Track Your Queue</h3>
+                    <p>View your ticket details and estimated waiting time in the My Queue section.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="home-bottom-cta">
+            <div>
+                <p class="home-eyebrow">READY TO GET STARTED?</p>
+                <h2>Spend less time waiting.</h2>
+                <p>Explore the available offices and check their queue information.</p>
+            </div>
+            <a href="app.html#offices" class="home-primary-button">View Campus Offices <span>→</span></a>
+        </section>
+
+        <footer class="home-footer">
+            <a href="index.html" class="footer-brand">QueueLess Campus</a>
+            <p>© 2026 QueueLess Campus. All rights reserved.</p>
+        </footer>
+    </main>
+</body>
+</html>
+
