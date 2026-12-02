@@ -101,3 +101,35 @@
                     <small>Demonstration customers</small>
                 </article>
             </div>
+    
+<!-- ADMIN MANUAL QUEUE CONTROL -->
+    <section class="admin-control-card">
+        <div>
+         <p class="eyebrow">MANUAL QUEUE CONTROL</p>
+        <h3>Customer Management</h3>
+        <p>
+            Click Next Customer to complete the current service
+            and call the next waiting customer.
+        </p>
+        </div>
+
+            <div class="admin-control-buttons">
+
+                <button type="button" id="next-customer" class="admin-primary-button">
+                    Next Customer →
+                </button>
+
+                    <button type="button" id="skip-customer" class="admin-secondary-button">
+                        Skip Customer
+                    </button>
+
+                    <button type="button" id="pause-queue" class="admin-secondary-button">
+                        Pause Queue
+                    </button>
+
+                </div>
+
+                <p id="admin-message" class="admin-message" aria-live="polite">
+                    Select an office to begin.
+                </p>
+            </section>
