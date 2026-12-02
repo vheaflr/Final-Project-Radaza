@@ -211,5 +211,40 @@
             </div>
             <span class="ticket-symbol">▤</span>
         </div>
+    
+    <form class="queue-form" id="queue-form">
+            <label for="student-id">Student ID</label>
+            <input type="text" id="student-id" placeholder="Enter your student ID" autocomplete="off" required>
+
+            <label for="selected-office">Select Office</label>
+            <select id="selected-office" required>
+                <option value="">Choose an office</option>
+                <option value="registrar">Registrar's Office</option>
+                <option value="cashier">Cashier's Office</option>
+                <option value="clinic">Campus Clinic</option>
+                <option value="guidance">Guidance and Counselling</option>
+                <option value="atao">ATAO</option>
+                <option value="sasafao">SASAFAO</option>
+                <option value="sasdd">SASDD Office</option>
+            </select>
+            <button type="submit" class="join-button" id="join-queue-button">Join Queue</button>
+            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+            <p class="form-note">This is a demonstration queue system. Queue information is saved in this browser.</p>
+        </form>
+
+<!-- GENERATED VIRTUAL TICKET -->
+        <div class="ticket-result" id="ticket-result" hidden>
+            <p class="eyebrow">YOUR QUEUE TICKET</p>
+            <h3>Your queue number is</h3>
+            <strong id="ticket-number">R-025</strong>
+            <p>Office: <strong id="ticket-office">Registrar's Office</strong></p>
+            <p>People ahead of you: <strong id="ticket-position">0</strong></p>
+            <p>Estimated waiting time: <strong id="ticket-wait">0 minutes</strong></p>
+
+            <div class="ticket-actions">
+                <button type="button" class="clear-ticket-button" id="clear-ticket">Clear Ticket</button>
+            </div>
+        </div>
+    </section>
 
 
