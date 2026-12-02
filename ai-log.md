@@ -54,3 +54,37 @@ Minimum of 5 meaningful AI logs.
 - **How I tested it:** Live Preview
 
 - **What I learned:** JavaScript needs element selectors, data arrays, rendering functions, event listeners, and dialog controls to make the page interactive.
+
+## Entry 2: December 2, 2026
+- **User Story:** As a student, I want to view the current queue status of a selected office, so that I know how many people are ahead of me and how long I will have to wait.
+
+- **What I asked:** Asked for a step-by-step plan (with no code yet) for US2: viewing a selected campus office's current queue status (AC2.1: number currently being served, AC2.2: total people waiting).
+
+- **What the AI suggested:** A 4-step plan: (1) build the HTML dropdown and status display with accessible labels, (2) style it for mobile screens, (3) store office queue data in a JavaScript array or localStorage, and (4) connect the dropdown to update the numbers on screen.
+
+- **What I changed or rejected, and why:** I make the suggestion possible depending on what I can do.
+
+- **How I tested it:** Live Preview
+
+- **What I learned:** Extra Bracket can damage your code.
+
+## Entry 3:
+- **User Story:**
+- **What I asked:** Asked for the Step 1 code and file location for US3 (requesting and receiving a virtual queue number via a modal form).
+
+- **What the AI suggested:** Adding a "Get Queue Number" trigger button, a hidden ticket display box, and a native HTML `<dialog>` modal containing a `<form>` with required inputs for Full Name and Student ID inside `index.html`.
+
+- **What I changed or rejected, and why:** Instead of "get queue number" I applied join queue and instead of full name they just need to put their ID numbers.
+
+- **How I tested it:** Live preview and tried with my own ID number for demonstration.
+
+- **What I learned:** I learned that adding required to <input> tags makes the browser check for empty fields automatically before submitting.
+
+## Entry 4:
+- **User Story:**
+- **What I asked:**
+- **What the AI suggested:** 
+- **What I changed or rejected, and why:** 
+- **How I tested it:**
+- **What I learned:**
+
