@@ -13,7 +13,7 @@ QueueLess Campus – A front-end web application prototype (built with HTML, CSS
 Campus Staffs; Students
 
 ## Solution
-• Provide a browser-based, responsive interface (usable on phones, tablets, and computers without installation) featuring dark/light modes and search/filtering to quickly locate offices
+• Provide a browser-based, responsive interface (usable on phones, tablets, and computers without installation) featuring search/filtering to quickly locate offices
 
 • Display real-time simulated queue metrics including the current number being served, total people waiting, and estimated wait time
 
