@@ -27,7 +27,8 @@ Office Selection & Search; Live Queue Status Display; Virtual Queue Number Gener
 - Homepage: The Landing page where you can see what this website is all about
 - Office page: where you can see the available offices
 - Queue Status page: where you can see the queue status of each offices
-- 
+- Admin Login page: here you can see the admin login page where only admin staffs is authorized to log in.
+- Admin page: where admin can have control and can manage the queues.
 
 ## Team
 Vhea Flor G. Radaza - Developer
