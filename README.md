@@ -1,4 +1,4 @@
-# [App Name]
+# QueueLess Campus
 QueueLess Campus – A front-end web application prototype (built with HTML, CSS, and JavaScript) for Students and Campus Office Staff to manage campus office lines.
 
 ## Problem
